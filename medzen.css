@@ -102,6 +102,63 @@ body {
   font-size: 12px;
 }
 
+.social-contact {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  padding: 0 24px 72px;
+}
+
+.social-contact a {
+  display: flex;
+  min-width: min(320px, 100%);
+  align-items: center;
+  gap: 13px;
+  padding: 16px 20px;
+  border: 1px solid #d5e0eb;
+  border-radius: 10px;
+  background: #fff;
+  color: #173b63;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.social-contact a:hover {
+  transform: translateY(-2px);
+  border-color: #78a6c8;
+  box-shadow: 0 8px 22px rgba(23, 59, 99, 0.1);
+}
+
+.social-contact a > span:first-child {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  flex: 0 0 40px;
+  place-items: center;
+  border-radius: 50%;
+  background: #e8f1f8;
+  color: #173b63;
+  font-size: 19px;
+}
+
+.social-contact small,
+.social-contact strong {
+  display: block;
+}
+
+.social-contact small {
+  margin-bottom: 4px;
+  color: #62758a;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.social-contact strong {
+  overflow-wrap: anywhere;
+  font-size: 13px;
+  font-weight: 700;
+}
+
 .nav-links,
 .button,
 .filter-chip,
@@ -524,6 +581,11 @@ textarea:focus-visible {
 
   .hero-coming-soon-location {
     font-size: 11px;
+  }
+
+  .social-contact {
+    flex-direction: column;
+    padding: 0 22px 56px;
   }
 
   .nav-links.open {
