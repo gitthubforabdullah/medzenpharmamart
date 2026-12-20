@@ -226,10 +226,11 @@ label,
   height: 62px;
   flex: 0 0 62px;
   overflow: hidden;
-  border: 1px solid #d5e0eb;
-  border-radius: 12px;
-  background: #fff;
-  box-shadow: 0 4px 14px rgba(16, 45, 79, 0.12);
+  background: none !important;
+  /* border: 1px solid #d5e0eb; */
+  /* border-radius: 12px; */
+  /* background: #fff; */
+  /* box-shadow: 0 4px 14px rgba(16, 45, 79, 0.12); */
 }
 
 .brand-mark img {
@@ -663,6 +664,7 @@ textarea:focus-visible {
   background: linear-gradient(145deg, #fff 0%, #edf4fa 100%);
 }
 
+<<<<<<< HEAD
 /* Pharmacy interior photo gallery */
 .interior-gallery {
   display: grid;
@@ -693,3 +695,10 @@ textarea:focus-visible {
   .interior-gallery { gap: 9px; }
   .interior-gallery figcaption { padding: 9px 7px; font-size: 9px; }
 }
+=======
+@media (max-width: 320px) {
+  .footer-main {
+    grid-template-columns: 1fr 1fr; /* equal 2 columns */
+  }
+}
+>>>>>>> b8950e0d97602addc08aef907a9ec3e29d59426d
