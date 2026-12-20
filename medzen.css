@@ -662,3 +662,34 @@ textarea:focus-visible {
 .coming-soon-popup {
   background: linear-gradient(145deg, #fff 0%, #edf4fa 100%);
 }
+
+/* Pharmacy interior photo gallery */
+.interior-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.interior-gallery figure {
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid var(--line);
+  box-shadow: 0 10px 28px rgba(23, 50, 75, 0.08);
+}
+.interior-gallery img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+.interior-gallery figcaption {
+  padding: 11px 10px;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.4;
+}
+@media (max-width: 700px) {
+  .interior-gallery { gap: 9px; }
+  .interior-gallery figcaption { padding: 9px 7px; font-size: 9px; }
+}
