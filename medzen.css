@@ -226,10 +226,11 @@ label,
   height: 62px;
   flex: 0 0 62px;
   overflow: hidden;
-  border: 1px solid #d5e0eb;
-  border-radius: 12px;
-  background: #fff;
-  box-shadow: 0 4px 14px rgba(16, 45, 79, 0.12);
+  background: none !important;
+  /* border: 1px solid #d5e0eb; */
+  /* border-radius: 12px; */
+  /* background: #fff; */
+  /* box-shadow: 0 4px 14px rgba(16, 45, 79, 0.12); */
 }
 
 .brand-mark img {
@@ -661,4 +662,10 @@ textarea:focus-visible {
 
 .coming-soon-popup {
   background: linear-gradient(145deg, #fff 0%, #edf4fa 100%);
+}
+
+@media (max-width: 320px) {
+  .footer-main {
+    grid-template-columns: 1fr 1fr; /* equal 2 columns */
+  }
 }
