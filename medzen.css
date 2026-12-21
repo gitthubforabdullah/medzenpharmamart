@@ -790,3 +790,60 @@ textarea:focus-visible {
     align-items: center;
   }
 }
+
+.social-contact-links a {
+  min-width: min(190px, 100%);
+}
+
+.social-contact-links a > span:first-child {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  flex: 0 0 40px;
+  place-items: center;
+  border-radius: 50%;
+  background: #e8f1f8;
+}
+
+.social-contact-links svg {
+  width: 22px;
+  height: 22px;
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.social-contact-links svg:first-child,
+.social-contact-links a:first-child svg {
+  fill: none;
+}
+
+.social-contact-links a:first-child .icon-dot {
+  fill: currentColor;
+}
+
+.social-emails {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+}
+
+.social-emails a {
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #173b63;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.social-emails a:hover {
+  transform: none;
+  border-color: transparent;
+  box-shadow: none;
+  text-decoration: underline;
+}
