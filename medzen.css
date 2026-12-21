@@ -847,3 +847,35 @@ textarea:focus-visible {
   box-shadow: none;
   text-decoration: underline;
 }
+
+.social-contact {
+  padding-bottom: 48px;
+}
+
+.social-contact-links {
+  gap: 14px;
+}
+
+.social-contact-links a {
+  display: grid;
+  min-width: 0;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  place-items: center;
+  border-radius: 50%;
+}
+
+.social-contact-links a > span:first-child {
+  display: none;
+}
+
+.social-contact-links a:hover {
+  color: #fff;
+  background: #173b63;
+}
+
+.social-contact-links svg {
+  width: 22px;
+  height: 22px;
+}
